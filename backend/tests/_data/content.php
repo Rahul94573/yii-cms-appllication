@@ -1,0 +1,40 @@
+<?php
+
+return [
+    'content1' => [
+        'id' => 1,
+        'tenant_id' => 1,
+        'title' => 'Sample Article',
+        'slug' => 'sample-article',
+        'body' => '<p>This is a sample article content with <strong>rich text</strong> formatting.</p>',
+        'excerpt' => 'This is a sample article excerpt.',
+        'status' => 'published',
+        'author_id' => 1,
+        'created_at' => time() - 86400,
+        'updated_at' => time() - 86400,
+    ],
+    'content2' => [
+        'id' => 2,
+        'tenant_id' => 1,
+        'title' => 'Draft Article',
+        'slug' => 'draft-article',
+        'body' => '<p>This is a draft article that is not yet published.</p>',
+        'excerpt' => 'Draft article excerpt.',
+        'status' => 'draft',
+        'author_id' => 2,
+        'created_at' => time() - 3600,
+        'updated_at' => time() - 3600,
+    ],
+    'content3' => [
+        'id' => 3,
+        'tenant_id' => 2,
+        'title' => 'Tenant 2 Article',
+        'slug' => 'tenant-2-article',
+        'body' => '<p>This article belongs to tenant 2.</p>',
+        'excerpt' => 'Tenant 2 article excerpt.',
+        'status' => 'published',
+        'author_id' => 4,
+        'created_at' => time() - 7200,
+        'updated_at' => time() - 7200,
+    ],
+];

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TinyMCE Test</title>
+    <script src="https://cdn.jsdelivr.net/npm/tinymce@6/tinymce.min.js"></script>
+</head>
+<body>
+    <h1>TinyMCE Test Page</h1>
+    <form>
+        <textarea id="test-editor">
+            <h2>Welcome to TinyMCE!</h2>
+            <p>This is a test to verify TinyMCE works without API key issues.</p>
+        </textarea>
+        <br><br>
+        <button type="button" onclick="getContent()">Get Content</button>
+        <button type="button" onclick="setContent()">Set Content</button>
+    </form>
+
+    <script>
+        tinymce.init({
+            selector: '#test-editor',
+            height: 300,
+            menubar: false,
+            branding: false,
+            promotion: false,
+            plugins: [
+                'advlist', 'autolink', 'lists', 'link', 'image', 'charmap', 'preview',
+                'anchor', 'searchreplace', 'visualblocks', 'code', 'fullscreen',
+                'insertdatetime', 'media', 'table', 'help', 'wordcount'
+            ],
+            toolbar: 'undo redo | blocks | bold italic forecolor | alignleft aligncenter alignright alignjustify | bullist numlist outdent indent | removeformat | help | fullscreen | code',
+            content_style: 'body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; line-height: 1.6; }',
+            setup: function (editor) {
+                editor.on('init', function () {
+                    console.log('TinyMCE initialized successfully - no API key required!');
+                });
+            }
+        });
+
+        function getContent() {
+            const content = tinymce.get('test-editor').getContent();
+            alert('Content: ' + content);
+        }
+
+        function setContent() {
+            tinymce.get('test-editor').setContent('<h2>New Content</h2><p>This content was set programmatically!</p>');
+        }
+    </script>
+</body>
+</html>

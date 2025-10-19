@@ -1,0 +1,40 @@
+<?php
+
+return [
+    'log1' => [
+        'id' => 1,
+        'tenant_id' => 1,
+        'user_id' => 1,
+        'action' => 'login',
+        'model_class' => null,
+        'model_id' => null,
+        'changes' => json_encode(['ip' => '127.0.0.1']),
+        'ip_address' => '127.0.0.1',
+        'user_agent' => 'Mozilla/5.0 Test Browser',
+        'created_at' => time() - 3600,
+    ],
+    'log2' => [
+        'id' => 2,
+        'tenant_id' => 1,
+        'user_id' => 2,
+        'action' => 'content_created',
+        'model_class' => 'common\\models\\Content',
+        'model_id' => 1,
+        'changes' => json_encode(['title' => 'Sample Article', 'status' => 'draft']),
+        'ip_address' => '127.0.0.1',
+        'user_agent' => 'Mozilla/5.0 Test Browser',
+        'created_at' => time() - 1800,
+    ],
+    'log3' => [
+        'id' => 3,
+        'tenant_id' => 2,
+        'user_id' => 4,
+        'action' => 'user_created',
+        'model_class' => 'common\\models\\User',
+        'model_id' => 4,
+        'changes' => json_encode(['username' => 'admin2', 'role' => 'admin']),
+        'ip_address' => '192.168.1.100',
+        'user_agent' => 'Mozilla/5.0 Test Browser',
+        'created_at' => time() - 7200,
+    ],
+];

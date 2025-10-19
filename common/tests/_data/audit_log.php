@@ -1,0 +1,40 @@
+<?php
+
+return [
+    [
+        'id' => 1,
+        'tenant_id' => 1,
+        'user_id' => 1,
+        'action' => 'login',
+        'model_class' => null,
+        'model_id' => null,
+        'changes' => null,
+        'ip_address' => '127.0.0.1',
+        'user_agent' => 'Mozilla/5.0 Test Browser',
+        'created_at' => 1402312317,
+    ],
+    [
+        'id' => 2,
+        'tenant_id' => 1,
+        'user_id' => 1,
+        'action' => 'create',
+        'model_class' => 'common\models\Content',
+        'model_id' => 1,
+        'changes' => '{"title": "Test Article 1", "status": "draft"}',
+        'ip_address' => '127.0.0.1',
+        'user_agent' => 'Mozilla/5.0 Test Browser',
+        'created_at' => 1402312318,
+    ],
+    [
+        'id' => 3,
+        'tenant_id' => 2,
+        'user_id' => 4,
+        'action' => 'upload',
+        'model_class' => 'common\models\File',
+        'model_id' => 3,
+        'changes' => '{"filename": "tenant2-image.png"}',
+        'ip_address' => '192.168.1.1',
+        'user_agent' => 'Mozilla/5.0 Test Browser',
+        'created_at' => 1402312319,
+    ],
+];

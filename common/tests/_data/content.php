@@ -1,0 +1,40 @@
+<?php
+
+return [
+    [
+        'id' => 1,
+        'tenant_id' => 1,
+        'title' => 'Test Article 1',
+        'slug' => 'test-article-1',
+        'body' => '<p>This is the body of test article 1.</p>',
+        'excerpt' => 'This is the body of test article 1.',
+        'status' => 'published',
+        'author_id' => 1,
+        'created_at' => 1402312317,
+        'updated_at' => 1402312317,
+    ],
+    [
+        'id' => 2,
+        'tenant_id' => 1,
+        'title' => 'Draft Article',
+        'slug' => 'draft-article',
+        'body' => '<p>This is a draft article.</p>',
+        'excerpt' => 'This is a draft article.',
+        'status' => 'draft',
+        'author_id' => 2,
+        'created_at' => 1402312318,
+        'updated_at' => 1402312318,
+    ],
+    [
+        'id' => 3,
+        'tenant_id' => 2,
+        'title' => 'Tenant 2 Article',
+        'slug' => 'tenant-2-article',
+        'body' => '<p>This article belongs to tenant 2.</p>',
+        'excerpt' => 'This article belongs to tenant 2.',
+        'status' => 'published',
+        'author_id' => 4,
+        'created_at' => 1402312319,
+        'updated_at' => 1402312319,
+    ],
+];
